@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "RNS_Epilepsy-iBIDS",
-  "description": "A long-term intracranial EEG (iEEG) dataset from 8 epilepsy patients implanted with a responsive neurostimulation (RNS) system, recorded from bilateral epileptic lesion areas. Each recording contains 90 seconds of dual-channel iEEG around each stimulation, with stimulation markers and clinician-set stimulation parameters provided. The dataset supports study of changes in seizure onset patterns over the course of epilepsy and of iEEG changes following electrical stimulation.",
-  "methods_description": "Dual-channel iEEG was recorded with RNS devices around each stimulation event (60 s before stimulation onset and about 30 s after its end). Data were stored in EDF format and organized in BIDS, with one week of recordings per session covering days with frequent seizure onsets. Patients were included if seizures were intracranially recorded for more than six months. Stimulation parameters set at clinical follow-ups are stored in the ieeg.json files. Technical validation used power spectral analysis, envelope length, and phase locking value.",
+  "description": "A long-term intracranial EEG (iEEG) dataset from 8 epilepsy patients implanted with responsive neurostimulation (RNS) devices, with dual-channel recordings from bilateral epileptic lesion areas. Each recording spans about 90 seconds around a stimulation event, and stimulation markers and parameters are provided. The dataset supports study of how seizure onset patterns change as epilepsy develops and how iEEG characteristics change after electrical stimulation.",
+  "methods_description": "Dual-channel iEEG was recorded by RNS devices around each stimulation: 60 seconds before stimulation onset and about 30 seconds after its end. Stimulation parameters were set by the neurosurgeon at regular clinical follow-ups. Patients were included if seizures were intracranially recorded for more than six months. Each session covers one week and includes all seizures within a high-frequency seizure-onset day. Data are stored as EDF in BIDS format. Technical validation used power spectral analysis, envelope length, and phase locking value.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -89,8 +89,7 @@
     ".edf",
     ".json",
     ".md",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "8dd84dc518ad53b9c450c8d6982454798f2436636bc4d8def60bcec9c495a6fe"
+  "source_hash": "3988d693a13cd412678f69ae3a1c386d1e41bed30ec5b8a5e2a82040471815b3"
 }
