@@ -1,2 +1,7 @@
+1.0.1 2026-10-22
+  - channels.tsv of 1 recordings = the data-file header channel list (name, order, count; matched by name): 0 rows renamed to the header name, 0 rows added, 1 rows removed (kept in sourcedata/channels-removed-2026-10-18/), 0 files reordered. Before, mne_bids could not apply channels.tsv to these files (count or name mismatch).
+  - sub-02_ses-17_task-seizure_run-19_ieeg.json: SEEGChannelCount 2 -> 1, the one remaining DBS-typed contact (the dataset counts DBS-typed depth contacts in SEEGChannelCount; BIDS 1.8.0 has no DBS count field).
+  - README: section 'Channel names follow the data headers'.
+
 1.0.0 2025-12-16
   - Main 01
